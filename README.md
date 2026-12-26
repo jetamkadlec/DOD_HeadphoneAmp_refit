@@ -3,11 +3,11 @@
 ## Scope of this refit
 I wanted to get rid of noise and have independent channels. I want to reuse original chassis and power transformer, most of front panel connectors and volume potentiometers. Goal is to have 4 small, separate headphone amp boards and respective input boards (made by PCB manufacturer as one panel with breakaway tabs) and separate power supply board (made by me).
  ## The internals
- This amp has fairly intricate internals, left side contains input buffers and (very strange) [JRC13600D](docs/NJM13600_NJM13700.pdf) transconductance amplifier, which is probably responsible for soft-start and maybe clipping control? Some JRC4560 audio op-amps do the processing and also one (why just this one?) JRC2904 op-amps, which is just basically worse version of the 4590.
+ This amp has fairly intricate internals, left side contains input buffers and (very strange) [JRC13600D](docs/NJM13600_NJM13700.pdf) transconductance amplifier, which is probably responsible for soft-start and maybe clipping control? Some JRC4560 audio op-amps do the processing and also one (why just this one?) JRC2904 op-amps, which is just basically worse version of the 4560.
  
  ![PCB from original amp](docs/gutshot.jpg)
 
- Visible on right side, I already experimented with replacing original TDA2822 chips, which I've found to be main source of noise, with some adapter boards I designed. Those contained audio op-amps, and turned respective channels to basic CMoy amps. Also the enormous capacitor I soldered in trying to fight noise and hum.
+ Visible on right side, I already experimented with replacing original TDA2822 power amp chips, which I've found to be main source of noise, with some adapter boards I designed. Those contained audio op-amps, and turned respective channels to basic CMoy amps. Also the enormous capacitor I soldered in trying to fight noise and hum.
  
  Whole device is powered from small 24-0-24 ACV transformer, but no split-rail supply is used. Instead, there are 3 (yes, three!) 7812 regulators providing three 12 V single supply rails. Transformer is connected via 2,54mm connector. 
 ## Known parts and dimensions
