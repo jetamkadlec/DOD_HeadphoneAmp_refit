@@ -12,8 +12,9 @@ I wanted to get rid of noise and have independent channels. I want to reuse orig
  Whole device is powered from small 24-0-24 ACV transformer, but no split-rail supply is used. Instead, there are 3 (yes, three!) 7812 regulators providing three 12 V single supply rails. Transformer is connected via 2,54mm connector. 
 ## Known parts and dimensions
 
- - Input/output connectors -- knockoff Neutrik NRJ6HH.
- - Volume potentiometrs -- same footprint as Alps RK163 type, dual, C50K (weird choice).
+ - Input/output connectors - knockoff Neutrik NRJ6HH.
+ - Power input connector - 3pin Molex KK254 or similar.
+ - Volume potentiometrs - same footprint as Alps RK163 type, dual, C50K (weird choice).
  - Center-center distance between volume pot and output connector = 26,5mm. This has to be replicated to fit existing chassis holes.
  - 6,35mm jack protrusion from PCB ~ 2mm. No nuts are used in original design.
  - 1u/50V and 10u/16V THT capacitors with 5mm pin spacing, useful to reuse as input coupling.
